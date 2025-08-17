@@ -254,7 +254,7 @@ class DrawingApp:
         self.root.mainloop()
 
 if __name__ == "__main__":
-    if(os.path.exists("model.pth") is False):
+    if(os.path.exists("modern_lenet5.pth") is False):
         print("Run train.py first")
         exit(-1)
     device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
